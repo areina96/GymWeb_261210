@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../GymWeb_261210.Contracts/GymWeb_261210.Contracts.csproj" />
+  <Project Path="GymWeb_261210.Client/GymWeb_261210.Client.csproj" />
+</Solution>

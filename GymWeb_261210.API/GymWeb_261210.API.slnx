@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../GymWeb_261210.Contracts/GymWeb_261210.Contracts.csproj" />
+  <Project Path="GymWeb_261210.API/GymWeb_261210.API.csproj" />
+  <Project Path="GymWeb_261210.Domain/GymWeb_261210.Domain.csproj" />
+  <Project Path="GymWeb_261210.Infraestructure/GymWeb_261210.Infraestructure.csproj" />
+</Solution>
